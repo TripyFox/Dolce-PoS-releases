@@ -1,5 +1,21 @@
 # Changelog
 
+## [v1.0.39](https://github.com/TripyFox/Dolce-PoS-releases/releases/tag/v1.0.39)
+
+Changes from v1.0.33 to v1.0.39.
+
+### Improved
+
+- Keep the till usable when a printer fails, plus three safety fixes
+- Reject incomplete or damaged backups before restoring the till
+- Document recovery when an older till cannot open upgraded data
+
+### Fixed
+
+- Fix lost writes during import, restore and update
+- Prevent background compression from overwriting same-minute backups
+- Preserve failed print jobs when a printer is disabled
+
 ## [v1.0.33](https://github.com/TripyFox/Dolce-PoS-releases/releases/tag/v1.0.33)
 
 Changes from v1.0.26 to v1.0.33.
