@@ -1,5 +1,22 @@
 # Changelog
 
+## [v1.0.33](https://github.com/TripyFox/Dolce-PoS-releases/releases/tag/v1.0.33)
+
+Changes from v1.0.26 to v1.0.33.
+
+### Improved
+
+- Document PR version classification for Codex and Claude
+- Automate patch and minor version bumps and require owner approval for major releases
+- Generate complete release notes and maintain a public changelog
+
+### Maintenance
+
+- Limit Cargo cache growth after merges and local verification
+- Keep the published changelog in the source repository
+- Run Playwright specs in parallel with isolated test servers
+- Speed up verification with optimized debug PIN hashing and Playwright clocks
+
 ## [v1.0.26](https://github.com/TripyFox/Dolce-PoS-releases/releases/tag/v1.0.26)
 
 Changes from v1.0.20 to v1.0.26.
