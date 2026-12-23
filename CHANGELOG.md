@@ -1,5 +1,17 @@
 # Changelog
 
+## [v1.4.0](https://github.com/TripyFox/Dolce-PoS-releases/releases/tag/v1.4.0)
+
+Changes from v1.2.1 to v1.4.0.
+
+### Added
+
+- A Hand-over ticket for Carnaval mode
+
+### Improved
+
+- Carnaval mode: a one-screen takeout till with one large Pickup number
+
 ## [v1.2.1](https://github.com/TripyFox/Dolce-PoS-releases/releases/tag/v1.2.1)
 
 Changes from v1.0.39 to v1.2.1.
