@@ -1,5 +1,20 @@
 # Changelog
 
+## [v1.2.1](https://github.com/TripyFox/Dolce-PoS-releases/releases/tag/v1.2.1)
+
+Changes from v1.0.39 to v1.2.1.
+
+### Improved
+
+- Always answer a Hebbes message that is too large
+- Keep kitchen tickets that did not print, and show them on till and phones
+- Keep the line staff tapped when an earlier add is answered later
+- Wrong PINs lead to a PIN wait
+
+### Maintenance
+
+- Make three e2e tests wait for the server's answer
+
 ## [v1.0.39](https://github.com/TripyFox/Dolce-PoS-releases/releases/tag/v1.0.39)
 
 Changes from v1.0.33 to v1.0.39.
