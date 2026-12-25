@@ -1,5 +1,17 @@
 # Changelog
 
+## [v1.4.2](https://github.com/TripyFox/Dolce-PoS-releases/releases/tag/v1.4.2)
+
+Changes from v1.4.0 to v1.4.2.
+
+### Improved
+
+- A grey frame around Nu meegeven, so only the Selected line is blue
+
+### Maintenance
+
+- One more go for a failed browser test in publish-release
+
 ## [v1.4.0](https://github.com/TripyFox/Dolce-PoS-releases/releases/tag/v1.4.0)
 
 Changes from v1.2.1 to v1.4.0.
